@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nifty Predictor</title>
+<meta name="description" content="Predicts whether the Nifty 50 will close higher or lower on the next trading session, using overnight moves in global markets.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Nifty Predictor</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="history.html">Prediction history</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Nifty Predictor</h1>
+        <p class="lede">Predicts whether the Nifty 50 will close higher or lower on the next trading session, using overnight moves in global markets.</p>
+        <a class="cta" href="dashboard.html">Explore dashboard</a>
+        <p class="fineprint">A learning project built on 10 years of market data. Not investment advice.</p>
+      </div>
+      <div class="forecast" id="forecast" aria-live="polite"><p class="fc-sub">Loading the latest prediction…</p></div>
+    </section>
+
+    <section class="block" aria-labelledby="snap-h">
+      <h2 class="sec" id="snap-h">Latest market snapshot</h2>
+      <p class="sec-note" id="snapNote"></p>
+      <div class="snap" id="snapGrid"></div>
+    </section>
+
+    <section class="block" aria-labelledby="how-h">
+      <h2 class="sec" id="how-h">How it works</h2>
+      <p class="sec-note">India's market closes before the US and other global markets finish trading. The model uses what happens in between.</p>
+      <ol class="steps">
+        <li><h3>Collect overnight moves</h3><p>After each Indian close, it reads the S&amp;P 500, US fear index, dollar, bond yields, gold, oil and Asian markets.</p></li>
+        <li><h3>Estimate the odds</h3><p>A simple statistical model turns those 12 signals into the chance that Nifty closes higher next session.</p></li>
+        <li><h3>Call only when clear</h3><p>If the odds are close to the usual up-rate, the model says "No call" instead of guessing.</p></li>
+        <li><h3>Check the result</h3><p>After the session, the prediction is compared with what actually happened and added to the public record.</p></li>
+      </ol>
+      <div class="record" id="record"></div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap"><p>Nifty Predictor is an educational project. It does not give investment advice, and its predictions should not be used to trade. Most of its accuracy comes from the overnight opening gap, which is already visible to traders when the market opens.</p></div>
+</footer>
+
+<script src="js/app.js"></script>
+<script src="js/landing.js"></script>
+</body>
+</html>

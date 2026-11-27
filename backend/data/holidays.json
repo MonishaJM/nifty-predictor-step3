@@ -1,0 +1,1 @@
+{"_note": "Add NSE trading holidays here as YYYY-MM-DD strings so the next-session date skips them.", "holidays": []}

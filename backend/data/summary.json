@@ -1,0 +1,90 @@
+{
+  "latest": {
+    "as_of": "2026-11-26",
+    "target_date_estimate": "2026-11-27",
+    "p_up": 0.5303,
+    "threshold": 0.5388,
+    "cutoff": 0.062,
+    "contributions": {
+      "sp500_ret": -0.0101,
+      "nikkei_ret": -0.0058,
+      "hangseng_ret": -0.0227,
+      "usdinr_ret": 0.0127,
+      "brent_ret": 0.0006,
+      "gold_ret": -0.0022,
+      "dxy_ret": 0.0016,
+      "us10y_chg": 0.0019,
+      "vix": 0.0003,
+      "vix_chg": -0.0404,
+      "usvix_chg": 0.1265,
+      "sp500_ret5": -0.0987
+    },
+    "intercept": 0.1576
+  },
+  "snapshot": {
+    "NIFTY 50": {
+      "value": 25884.5,
+      "change_pct": 0.2527184174598407
+    },
+    "India VIX": {
+      "value": 16.84000015258789,
+      "change_pct": -4.697226486261208
+    },
+    "S&P 500": {
+      "value": 7182.77978515625,
+      "change_pct": 0.0
+    },
+    "US VIX": {
+      "value": 26.799999237060547,
+      "change_pct": -5.266884518370551
+    },
+    "USD/INR": {
+      "value": 92.23760223388672,
+      "change_pct": -0.613103194113096
+    },
+    "Brent crude": {
+      "value": 94.61000061035156,
+      "change_pct": 0.0
+    },
+    "Gold": {
+      "value": 3535.800048828125,
+      "change_pct": 0.0
+    },
+    "Dollar index": {
+      "value": 103.66999816894531,
+      "change_pct": 0.0
+    },
+    "US 10Y yield": {
+      "value": 4.8480000495910645,
+      "change_pct": 0.0
+    }
+  },
+  "metrics": {
+    "n_predictions": 1766,
+    "accuracy_all": 0.5827,
+    "auc_all": 0.6229,
+    "always_up_baseline": 0.5419,
+    "n_confident": 878,
+    "coverage_confident": 0.4972,
+    "accuracy_confident": 0.6446,
+    "period": [
+      "2019-10-01",
+      "2026-11-25"
+    ],
+    "model": "Logistic regression (C=0.01), 12 overnight global features, walk-forward retrain every 21 days"
+  },
+  "features": [
+    "sp500_ret",
+    "nikkei_ret",
+    "hangseng_ret",
+    "usdinr_ret",
+    "brent_ret",
+    "gold_ret",
+    "dxy_ret",
+    "us10y_chg",
+    "vix",
+    "vix_chg",
+    "usvix_chg",
+    "sp500_ret5"
+  ]
+}
